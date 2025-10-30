@@ -1,0 +1,97 @@
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.task-item {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  border-left: 6px solid #64748b;
+  transform: perspective(800px) rotateY(3deg);
+  transition: all 0.3s ease;
+}
+.task-item:hover {
+  transform: perspective(800px) rotateY(0deg) translateY(-4px);
+  box-shadow: 0 10px 25px rgba(59,130,246,0.4);
+}
+
+/* Priority colors */
+.task-item.priority-Low { border-left-color: #10b981; }
+.task-item.priority-Medium { border-left-color: #f59e0b; }
+.task-item.priority-High { border-left-color: #ef4444; }
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #e2e8f0;
+}
+.task-header h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  text-shadow: 0 0 8px rgba(255,255,255,0.1);
+}
+.task-due-date {
+  font-size: 0.85rem;
+  color: #93c5fd;
+  font-weight: bold;
+}
+.task-description {
+  color: #cbd5e1;
+  margin: 10px 0;
+}
+
+.task-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.task-controls select {
+  background: rgba(255,255,255,0.1);
+  color: #e2e8f0;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+.delete-btn {
+  background: rgba(239, 68, 68, 0.2);
+  border: none;
+  border-radius: 8px;
+  color: #fca5a5;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.delete-btn:hover {
+  background: rgba(239,68,68,0.4);
+  transform: scale(1.1);
+}
+
+/* Status - Done effect */
+.task-item.status-Done {
+  opacity: 0.7;
+  filter: brightness(0.9);
+  transform: perspective(800px) rotateY(-2deg);
+}
+.task-item.status-Done h4 {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.reset-btn {
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(59,130,246,0.4);
+  transition: all 0.3s ease;
+}
+.reset-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(59,130,246,0.6);
+}

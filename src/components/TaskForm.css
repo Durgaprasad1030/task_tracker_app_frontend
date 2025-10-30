@@ -1,0 +1,54 @@
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: linear-gradient(160deg, #1e3a8a, #0f172a);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.task-form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(59,130,246,0.4);
+}
+
+.task-form h3 {
+  color: #60a5fa;
+  text-shadow: 0 0 10px rgba(96,165,250,0.6);
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  color: #f8fafc;
+  padding: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+.task-form input:focus,
+.task-form textarea:focus,
+.task-form select:focus {
+  box-shadow: 0 0 10px rgba(59,130,246,0.8);
+  border-color: #38bdf8;
+}
+
+.task-form button {
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(59,130,246,0.4);
+}
+.task-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(59,130,246,0.6);
+}
