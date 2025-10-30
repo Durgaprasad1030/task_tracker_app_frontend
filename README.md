@@ -67,8 +67,8 @@ task-tracker-app/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/task-tracker-insights.git
-cd task-tracker-insights
+git clone https://github.com/Durgaprasad1030/task_tracker_app_backend.git
+cd task_tracker_app_backend
 ```
 
 ### 2️⃣ Backend Setup
@@ -176,7 +176,7 @@ When the backend starts:
 
 **Durga Prasad Tadi**
 
-📧 your-tadidurgaprasad01@example.com  
+📧 tadidurgaprasad01@example.com  
 
 
 ---
